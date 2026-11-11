@@ -1,37 +1,29 @@
-# 👋 Hi, I'm Chetan Bhat
+# Hi, I'm Chetan Bhat
 
-### 🚀 Aspiring Machine Learning & AI Engineer | Python Enthusiast  
-I'm currently learning **Machine Learning, Deep Learning, and Data Science**, and I enjoy building projects that solve real-world problems using AI.  
-I love Python, clean code, and continuous learning.
-
----
-
-## 🔥 What I'm Working On
-- 🌱 Learning Machine Learning (supervised & unsupervised algorithms)  
-- 🤖 Exploring Deep Learning frameworks (TensorFlow & PyTorch)  
-- 📈 Building ML projects to improve real-world prediction accuracy  
-- 💡 Working on Kaggle datasets to sharpen my data skills
+## Interests
+- Machine Learning, Data Science, Web Development, Systems Programming
+- Learnt Python, GO, Javascript, HTML/CSS, SQL
+- Learning Lua
 
 ---
 
-## 🛠️ Skills i am learning
-**Languages:**  
-- Python 🐍  
-- SQL  
-- Markdown  
+## What I Work On
+- ML & DS workloads
+- Scalabale systems
+- Sometimes on the web
+
+---
 
 **ML & AI:**  
-- scikit-learn  
-- TensorFlow (beginner)  
-- PyTorch (beginner)  
-- NumPy, Pandas, Matplotlib  
-- Data Visualization  
-- EDA (Exploratory Data Analysis)
+- NumPy, Pandas, Matplotlib, Data Visualization, EDA (Exploratory Data Analysis), scikit-learn, PyTorch (beginner)
+
+**Systems Programming**
+- Go, Servers
 
 **Tools:**  
-- Jupyter Notebook  
-- Git & GitHub  
-- VS Code  
+- Jupyter Notebook
+- Git & GitHub
+- VS Code, Zed
 - GitHub Actions (learning)
 
 <!--
@@ -59,36 +51,20 @@ A collection of beginner-friendly Python projects:
 - Password generator  
 - File organizer script  
 
--->
----
+
 
 ## 📊 GitHub Stats
 ![Profile Views](https://komarev.com/ghpvc/?username=YourUserName&color=blue)  
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YourUserName&show_icons=true&theme=tokyonight)  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YourUserName&layout=compact&theme=tokyonight)
 
+-->
 ---
 
-## 🤝 Connect With Me
-- 💼 LinkedIn: [[Chetan Bhat](https://www.linkedin.com/in/chetanbhat-cb)](#)
-
-<!--
-- 📧 Email: yourname@example.com
--->
-
-✨ *Thanks for visiting! Feel free to check out my projects or connect with me. I'm always learning and happy to collaborate!*
+## Connect With Me
+- LinkedIn: [[Chetan Bhat](https://www.linkedin.com/in/chetanbhat-cb)]
+- Email: chetanbhatofficial19@gmail.com
 
 <!--
 **ChetanBhat29/ChetanBhat29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
