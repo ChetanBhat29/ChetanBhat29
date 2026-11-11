@@ -1,21 +1,21 @@
 # Hi, I'm Chetan Bhat
 
 ## Interests
-- Machine Learning, Data Science, Web Development, Systems Programming
+- Data Science, Web Development, Systems Programming
 - Learnt Python, GO, Javascript, HTML/CSS, SQL
 - Learning Lua
 
 ---
 
 ## What I Work On
-- ML & DS workloads
+- DS workloads
 - Scalabale systems
 - Sometimes on the web
 
 ---
 
 **ML & AI:**  
-- NumPy, Pandas, Matplotlib, Data Visualization, EDA (Exploratory Data Analysis), scikit-learn, PyTorch (beginner)
+- NumPy, Pandas, Matplotlib, Data Visualization, EDA (Exploratory Data Analysis)
 
 **Systems Programming**
 - Go, Servers
